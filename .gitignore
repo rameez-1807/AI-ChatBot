@@ -1,0 +1,7 @@
+chatbot-frontend/node_modules/
+chatbot-frontend/.next/
+chatbot-backend/venv/
+chatbot-backend/__pycache__/
+*.pyc
+.env
+.env.local
